@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="javascript/script.js" defer></script>
+    <meta name="description" content="Buy and sell items on eBay">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css" integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container-fluid d-flex flex-wrap align-items-center justify-content-between">
+
+    <!-- Logo on the left -->
+    <a class="navbar-brand" href="index.html">
+      <img src="images/logo.png" alt="Logo" class="logo">
+    </a>
+
+    <!-- Links on the right -->
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="product.html">Product</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="contact.html">Contact Us</a>
+      </li>
+    </ul>
+
+    <!-- Centered content block -->
+    <div class="w-100 d-flex flex-column align-items-center text-center mt-3">
+  <div class="datetime-container">
+    <div class="datetime">
+      <p id="date"></p>
+      <p id="time"></p>
+    </div>
+  </div>
+      <!-- Taglines -->
+      <p class="navbar-text header-tagline">
+        Francis' Frantic Friday Deals <i class="fa-solid fa-fire"></i>
+      </p>
+      <p class="navbar-text header-tagline-2">
+        Up to 99% off on stuff Francis found in his garage!
+      </p>
+
+      <!-- Search bar -->
+      <form class="d-flex search-form mt-2 mb-3">
+        <input class="form-control me-2" type="search" placeholder="Search..." aria-label="Search">
+        <button class="btn btn-light" type="submit">Search</button>
+      </form>
+
+      <!-- Buttons -->
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <button class="button button-1">
+          <i class="fa-solid fa-bolt-lightning"></i> I'm feeling lucky!
+        </button>
+        <button class="button button-2">
+          <i class="fa-solid fa-dollar-sign"></i> Show Me Deals!
+        </button>
+        <button class="button button-3">
+          <i class="fa-solid fa-gift"></i> Surprise Me!
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+  <div class="main">
+    
+   
+
+    <div class="header">
+    </div>
+
+
+    <div class="section_1">
+      <div class="heading-container text-start">
+      <h1>Francis' Trending Treasures</h1>
+      <h2>6 Items Francis Wants To Sell</h2>
+      </div>
+<div class="container my-5">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+    <!-- Card 1 -->
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/1.jpeg" class="card-img-top" alt="close up radio">
+        <div class="card-body">
+          <h3 class="Byline">Vintage Totally-Not-Broken Radio that Definitely Works</h3>
+           <p class="card-text-4">$45</p>
+      <p class="card-text-3 ">21 bids</p>
+            <p class="time">2hr 34m left</p>
+
+      <p class="gray-notice">Pre-Loved</p>
+      <p class="shipping">Free Shipping</p>
+       <div class=" button add-to-cart" id="addToCartBtn">
+  <i class="fa-solid fa-cart-plus"></i> Add to Cart
+</div>
+
+      
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/4.jpeg" class="card-img-top" alt="athletic shoe">
+        <div class="card-body">
+          <h3 class="Byline">Slightly Used Sneakers (Only Worn to 3 Marathons)  </h3>
+           <p class="card-text-4 color-change">$120</p>
+      <p class="card-text-3 ">21 bids</p>
+      <p class="time">1d 3hr 34m left</p>
+
+      <p class="gray-notice">Like New</p>
+      <p class="shipping">$12.99 Shipping</p>
+      <div class="add-to-cart"> <i class="fa-solid fa-cart-plus"></i>Add to Cart</div>
+        </div>
+      </div>
+    </div>
+
+   <!-- Card 3 -->
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/2.jpeg" class="card-img-top" alt="gaming controller">
+        <div class="card-body">
+          <h3 class="Byline">Gaming Controller (Controller Might Be Sticky)</h3>
+           <p class="card-text-4 color-change">$298</p>
+      <p class="card-text-3 ">8 bids</p>
+      <p class="time">1d 12m left</p>
+
+      <p class="gray-notice">Refurbished</p>
+      <p class="shipping">Free Shipping</p>
+      <div class="add-to-cart"> <i class="fa-solid fa-cart-plus"></i>Add to Cart</div>
+        </div>
+      </div>
+    </div>
+
+       <!-- Card 4 -->
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/5.jpeg" class="card-img-top" alt="watch">
+        <div class="card-body">
+          <h3 class="Byline">Luxury Watch (Definitely Real, Trust Me Bro)</h3>
+           <p class="card-text-4 color-change">$15</p>
+      <p class="card-text-3 ">3 bids</p>
+      <p class="time">45m left</p>
+
+      <p class="gray-notice">Brand New</p>
+      <p class="shipping">$4.99 Shipping</p>
+      <div class="add-to-cart"> <i class="fa-solid fa-cart-plus"></i>Add to Cart</div>
+        </div>
+      </div>
+    </div>
+
+       <!-- Card 5 -->
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/6.jpeg" class="card-img-top" alt="action figures for parts">
+        <div class="card-body">
+          <h3 class="Byline">Collectable Action Figure (Missing Both Arms But Still Awesome)</h3>
+           <p class="card-text-4 color-change">$8.50</p>
+      <p class="card-text-3 ">1 bid</p>
+      <p class="time">6hr 20m left</p>
+
+      <p class="gray-notice">For Parts</p>
+      <p class="shipping">$2.99 Shipping</p>
+      <div class="add-to-cart"> <i class="fa-solid fa-cart-plus"></i>Add to Cart</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/3.jpeg" class="card-img-top" alt="vinyl records">
+        <div class="card-body">
+          <h3 class="Byline">Rare Vinyl Records Collection (Some Scratches Add Character)</h3>
+           <p class="card-text-4 color-change">$75</p>
+      <p class="card-text-3 ">20 bids</p>
+      <p class="time">2d 18m left</p>
+
+      <p class="gray-notice">Vintage</p>
+      <p class="shipping">Free Shipping</p>
+      <div class="add-to-cart"> <i class="fa-solid fa-cart-plus"></i>Add to Cart</div>
+        </div>
+      </div>
+    </div>
+    </div>
+<div class="countdown-container">
+  <h2>🔥 Sale Starts In:</h2>
+  <div id="countdown">
+    <div><span id="days">00</span><label>Days</label></div>
+    <div><span id="hours">00</span><label>Hours</label></div>
+    <div><span id="minutes">00</span><label>Minutes</label></div>
+    <div><span id="seconds">00</span><label>Seconds</label></div>
+  </div>
+</div>
+   <div class="section_2">
+  <div class="container my-5">
+
+    <!-- First Row Heading -->
+    <div class="row">
+      <div class="col-12">
+        <h4 class="section-heading">Francis' Recommends (He Swears These Are Good)</h4>
+      </div>
+    </div>
+
+    <!-- ✅ FIRST ROW — EXACTLY 5 CARDS -->
+    <div class="row g-4">
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card">
+          <div class="image-wrapper">
+            <h5 class="card-title-overlay">Auction</h5>
+            <img src="images/15.jpeg" class="card-img-top" alt="vintage camera">
+          </div>
+          <div class="card-body">
+            <p class="card-text">Vintage Camera</p>
+            <p class="card-text">(Film Not Included)</p>
+            <p class="card-text-2">$209</p>
+            <p class="card-text-3">38 bids</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card">
+          <div class="image-wrapper">
+            <h5 class="card-title-overlay">Auction</h5>
+            <img src="images/8.jpeg" class="card-img-top" alt="handbag">
+          </div>
+          <div class="card-body">
+            <p class="card-text">Designer Handbag</p>
+            <p class="card-text">(100% Authentic)</p>
+            <p class="card-text-2">$55</p>
+            <p class="card-text-3">49 bids</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card">
+          <div class="image-wrapper">
+            <h5 class="card-title-overlay">Auction</h5>
+            <img src="images/7.jpeg" class="card-img-top" alt="furniture">
+          </div>
+          <div class="card-body">
+            <p class="card-text">Antique Furniture</p>
+            <p class="card-text">Chair Included At No Extra Cost</p>
+            <p class="card-text-2">$125</p>
+            <p class="card-text-3">2 bids</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card">
+          <div class="image-wrapper">
+            <h5 class="card-title-overlay">Auction</h5>
+            <img src="images/6.jpeg" class="card-img-top" alt="action figures">
+          </div>
+          <div class="card-body">
+            <p class="card-text">Mystery Box</p>
+            <p class="card-text">(Could Be Anything Probably Books)</p>
+            <p class="card-text-2">$12</p>
+            <p class="card-text-3">325 bids</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card">
+          <div class="image-wrapper">
+            <h5 class="card-title-overlay">Auction</h5>
+            <img src="images/5.jpeg" class="card-img-top" alt="watch">
+          </div>
+          <div class="card-body">
+            <p class="card-text">Limited Edition Nothing Special</p>
+            <p class="card-text">Edition Watch</p>
+            <p class="card-text-2">$199</p>
+            <p class="card-text-3">35 bids</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Second Row Heading -->
+    <div class="row mt-5">
+      <div class="col-12">
+        <h4 class="section-heading">
+          <i class="fa-solid fa-fire"></i> Francis' Hot Deals (Before He Changes His Mind)
+        </h4>
+      </div>
+    </div>
+
+    <!-- ✅ SECOND ROW — 4 CARDS + 1 BLANK SPACE -->
+    <div class="row g-4">
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card">
+          <div class="image-wrapper">
+            <h5 class="card-title-overlay">Auction</h5>
+            <img src="images/1.jpeg" class="card-img-top" alt="music player">
+          </div>
+          <div class="card-body">
+            <p class="card-text">Portable Music Player (It's Not an iPod, We Swear)</p>
+            <p class="card-text-2">$35</p>
+            <p class="card-text-3">67 bids</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card">
+          <div class="image-wrapper">
+            <h5 class="card-title-overlay">Auction</h5>
+            <img src="images/15.jpeg" class="card-img-top" alt="camera">
+          </div>
+          <div class="card-body">
+            <p class="card-text">Professional Camera</p>
+            <p class="card-text">Equipment May Need Repairs</p>
+            <p class="card-text-2">$145</p>
+            <p class="card-text-3">23 bids</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card">
+          <div class="image-wrapper">
+            <h5 class="card-title-overlay">Auction</h5>
+            <img src="images/4.jpeg" class="card-img-top" alt="shoes">
+          </div>
+          <div class="card-body">
+            <p class="card-text">Premium Athletic Shoes</p>
+            <p class="card-text">(Lightly Loved, Heavily Worn)</p>
+            <p class="card-text-2">$79</p>
+            <p class="card-text-3">23 bids</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card">
+          <div class="image-wrapper">
+            <h5 class="card-title-overlay">Auction</h5>
+            <img src="images/5.jpeg" class="card-img-top" alt="watch">
+          </div>
+          <div class="card-body">
+            <p class="card-text">Special Edition Watch</p>
+            <p class="card-text-2">$199</p>
+            <p class="card-text-3">18 bids</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✅ BLANK SPACE TO THE RIGHT -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2"></div>
+
+    </div>
+  </div>
+</div>
+
+
+   <!-- Footer Section -->
+<footer class="footer">
+  <div class="container">
+
+    <!-- Branding Header -->
+    <div class="footer-branding">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span>FrancisBay</span>
+    </div>
+
+    <!-- Footer Links -->
+    <div class="row">
+      <div class="col-sm">
+        <h5 class="site-map">Buy</h5>
+        <ul>
+          <li>Registration</li>
+          <li>Bidding & Buying Help</li>
+          <li>Stores</li>
+        </ul>
+      </div>
+
+      <div class="col-sm">
+        <h5 class="site-map">Sell</h5>
+        <ul>
+          <li>Start Selling</li>
+          <li>Learn to Sell</li>
+          <li>Affiliates</li>
+        </ul>
+      </div>
+
+      <div class="col-sm">
+        <h5 class="site-map">About</h5>
+        <ul>
+          <li>Company Info</li>
+          <li>News</li>
+          <li>Policies</li>
+        </ul>
+      </div>
+
+      <div class="col-sm">
+        <h5 class="site-map">Help</h5>
+        <ul>
+          <li>Contact Us</li>
+          <li>Resolution Centre</li>
+          <li>Security Centre</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Social Media Icons -->
+<div class="social-media">
+  <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+    <i class="fa-brands fa-facebook"></i>
+  </a>
+  <a href="https://www.twitter.com" target="_blank" aria-label="Twitter">
+    <i class="fa-brands fa-twitter"></i>
+  </a>
+  <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+</div>
+
+    <!-- Legal Notice -->
+    <p class="legal">&copy; 2025 Francis' Crazy Online Emporium — For entertainment purposes only. All rights reserved.</p>
+  </div>
+</footer>
+
+
+    
+</body>
+</html>
